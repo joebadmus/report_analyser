@@ -1,0 +1,25 @@
+Optional steps
+Create a virtual environment
+``conda create --name myenv python=3.9``
+Activate virtual environment
+``conda activate myenv``
+
+
+Deactivate virtual environment
+``conda deactivate``
+
+
+To build and Run docker conatiner
+```
+docker build -t pdf-report-analyser .
+<!-- docker run -p 5000:5000 -v $(pwd)/pdf_volume:/app/pdf_volume report-analyser-service -->
+docker run -it -p 5001:5001 -v $(pwd)/pdf_volume:/app/pdf_volume --name report_analyser report-analyser-service
+```
+
+To Run on local machine
+`` python -m pip install --break-system-packages -r requirements.txt``
+
+<!-- 
+check open ports
+lsof -PiTCP -sTCP:LISTEN      
+-->

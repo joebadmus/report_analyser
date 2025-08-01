@@ -1,0 +1,15 @@
+# Successfully installed 
+# Jinja2==3.1.6 
+# MarkupSafe==3.0.2 
+# PyPDF2==3.0.1 
+# Werkzeug==2.2.2 
+# click==8.1.8 
+# flask==2.0.1 
+# itsdangerous==2.2.0 
+# python-dotenv==1.1.1 
+# typing_extensions==4.14.1
+
+PyPDF2==3.0.1 
+Werkzeug==2.2.2 
+flask==2.0.1
+flask-cors==4.0.1
